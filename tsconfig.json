@@ -8,10 +8,12 @@
         "skipLibCheck": true,
         "declaration": true,
         "outDir": "dist",
+        "isolatedModules": true,
         "baseUrl": ".",
         "paths": {
             "@types": ["./src/@types/index.ts"],
-            "@types/*": ["./src/@types/*"]
+            "@types/*": ["./src/@types/*"],
+            "@/src/*": ["./src/*"]
         }
     },
     "include": [

@@ -790,3 +790,6 @@ window.CustomConsole = (): void => {
     new CustomConsoleViewer();
 };
 
+// Export the class for testing and direct usage
+export { CustomConsoleViewer };
+

@@ -565,3 +565,6 @@ class NextJsObserver {
 window.NextObserver = (config?: NextObserverConfig): void => {
     new NextJsObserver(config);
 };
+
+// Export the class for testing and direct usage
+export { NextJsObserver };
