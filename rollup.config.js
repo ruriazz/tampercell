@@ -61,6 +61,7 @@ export default [
   {
     input: {
       'next-observer': 'src/next-observer/index.ts',
+      'next-helpers': 'src/next-helpers/index.ts',
     },
     output: [
       {
@@ -108,6 +109,25 @@ export default [
         file: 'dist/next-observer/main.min.js',
         format: 'umd',
         name: 'NextObserver',
+        sourcemap: true,
+        plugins: [terser()],
+      },
+    ],
+    plugins: basePlugins,
+  },
+  {
+    input: 'src/next-helpers/index.ts',
+    output: [
+      {
+        file: 'dist/next-helpers/main.js',
+        format: 'umd',
+        name: 'NextHelpers',
+        sourcemap: true,
+      },
+      {
+        file: 'dist/next-helpers/main.min.js',
+        format: 'umd',
+        name: 'NextHelpers',
         sourcemap: true,
         plugins: [terser()],
       },
